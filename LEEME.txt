@@ -1,0 +1,4 @@
+VERSION 4 - INTERES FIJO
+Reemplace index.html, manifest.webmanifest y sw.js, y la carpeta icons.
+La cuota se calcula: capital/número de cuotas + (capital original x tasa por período).
+Después elimine la app anterior, borre solo la caché de Chrome y reinstale.
